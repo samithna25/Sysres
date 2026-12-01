@@ -2,7 +2,6 @@ import { Mail, Phone, MapPin } from 'lucide-react'
 import { navLinks, site } from '../content'
 
 export default function Footer() {
-  const links = [{ label: 'Home', href: '/' }, ...navLinks]
   return (
     <footer className="bg-navy text-sky-deep">
       <div className="mx-auto flex max-w-[90rem] flex-col gap-10 px-5 py-14 sm:px-8 md:flex-row md:items-start md:justify-between">
@@ -18,7 +17,7 @@ export default function Footer() {
         <nav aria-label="Footer" className="md:min-w-[10rem]">
           <p className="font-semibold text-white">Quick links</p>
           <ul className="mt-3 space-y-2 text-sm">
-            {links.map((l) => (
+            {navLinks.map((l) => (
               <li key={l.href}><a href={l.href} className="transition-colors hover:text-white">{l.label}</a></li>
             ))}
           </ul>

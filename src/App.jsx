@@ -38,7 +38,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    const match = navLinks.find((l) => l.href === path)
+    const match = path !== '/' ? navLinks.find((l) => l.href === path) : null
     document.title = match ? `${match.label} | ${site.name}` : site.name
   }, [path])
 
