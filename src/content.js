@@ -26,6 +26,67 @@ export const socialLinks = [
   { label: 'GitHub', href: '#' },
 ]
 
+export const projects = [
+  {
+    title: 'Improving Low-Level Isolation of Containers: Leveraging Microkernel Design',
+    summary:
+      'Investigates how microkernel architectures and isolated user-space servers can strengthen low-level container isolation—such as file system separation—compared to shared monolithic Linux kernels.',
+    tags: ['Containers', 'Microkernels', 'Systems Security'],
+    url: 'https://scholar.google.com/scholar?oi=bibs&cluster=13553148464177094126&btnI=1&hl=en',
+  },
+  {
+    title: 'Improving the Isolation in Unikernels by Leveraging Microkernel Design',
+    summary:
+      'Explores applying microkernel-inspired modularity and compartmentalization to unikernels, strengthening internal memory and fault isolation while preserving lightweight performance.',
+    tags: ['Unikernels', 'Microkernels', 'Isolation'],
+    url: 'https://scholar.google.com/scholar?oi=bibs&cluster=14001089888647539954&btnI=1&hl=en',
+  },
+  {
+    title: 'Improving Low-Level Isolation of Containers Inside Microkernel',
+    summary:
+      'Examines executing containerized workloads on a microkernel foundation with capability-based access control and isolated user-space servers to shrink the trusted computing base.',
+    tags: ['Containers', 'Microkernels', 'Operating Systems'],
+    url: 'https://scholar.google.com/scholar?oi=bibs&cluster=1934710908953013870&btnI=1&hl=en',
+  },
+  {
+    title: 'User-space Multipath TCP performance analysis',
+    summary:
+      'Evaluates the throughput, latency, and overhead trade-offs of running Multipath TCP (MPTCP) in user space compared with native kernel-space implementations.',
+    tags: ['Networking', 'MPTCP', 'Performance'],
+    url: 'https://scholar.google.com/scholar?oi=bibs&cluster=5149968164194636265&btnI=1&hl=en',
+  },
+  {
+    title:
+      'Scheduling Multipath Transmission Control Protocol To Improve The Throughput On Highly Asymmetric Links',
+    researcher: 'J.R.M. Dinendra Bandara Karunarathne',
+    summary:
+      'Investigates packet scheduling in Multipath TCP (MPTCP) to mitigate out-of-order delivery and receive-buffer blocking when operating over highly asymmetric links.',
+    tags: ['Networking', 'MPTCP', 'Scheduling'],
+  },
+  {
+    title:
+      'Towards Fault-Tolerant Hierarchical SDN: Formalizing the Autonomy Boundary of Local Controller-Managed Switches under Synchronization Failures',
+    researcher: 'P. M. Y. Pushpakumara',
+    summary:
+      'Formalizes the autonomy boundaries of local controller-managed switches in hierarchical Software-Defined Networks to sustain fault-tolerant operation during synchronization failures.',
+    tags: ['SDN', 'Fault Tolerance', 'Distributed Control'],
+  },
+  {
+    title: 'Adaptive Padding Defense for Website Fingerprinting Attack in QUIC',
+    researcher: 'K.A.A. Wanigarathne',
+    summary:
+      'Explores adaptive traffic-padding defenses within the QUIC transport protocol to counter website fingerprinting attacks.',
+    tags: ['QUIC', 'Network Security', 'Privacy'],
+  },
+  {
+    title: 'Shell Interface on an Experimental Microkernel based Operating System',
+    researcher: 'M.A.N.T. Marasinghe',
+    summary:
+      'Designs and implements a user-space command-line shell interface for interacting with an experimental microkernel-based operating system.',
+    tags: ['Microkernels', 'Operating Systems', 'Shell'],
+  },
+]
+
 export const team = {
   principalInvestigator: {
     name: 'Dr. D. A. S. Atukorale',
