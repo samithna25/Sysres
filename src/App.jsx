@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import Publications from './components/Publications'
 import Projects from './components/Projects'
 import Team from './components/Team'
 import Footer from './components/Footer'
@@ -61,6 +62,7 @@ export default function App() {
 
   let page = <ComingSoon path={path} />
   if (path === '/') page = <Hero />
+  else if (path === '/publications') page = <Publications />
   else if (path === '/projects') page = <Projects />
   else if (path === '/team') page = <Team />
 
