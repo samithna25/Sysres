@@ -26,6 +26,29 @@ export const socialLinks = [
   { label: 'GitHub', href: '#' },
 ]
 
+export const publications = [
+  {
+    title: 'Telltale Twin: Mutual Information in Multipath TCP Subflows',
+    authors: 'Tharindu Wijethilake, Chamath Keppitiyagama, Sachintha Pitigala, Kasun De Zoysa',
+    venue: 'International Journal on Advances in ICT for Emerging Regions (ICTer), Vol. 18, Issue 1, pp. 1–8',
+    year: '2025',
+    summary:
+      'Investigates the correlation between data flow characteristics across Multipath TCP (MPTCP) subflows using Mininet experiments, demonstrating that network information of an unseen subflow can be inferred by observing another subflow.',
+    url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR-2rYcAAAAJ&citation_for_view=aR-2rYcAAAAJ:zYLM7Y9cAGgC',
+  },
+  {
+    title:
+      'Telltale Twin-Predicting Latency of Unseen Subflow of Multipath Transmission Control Protocol Using Machine Learning',
+    authors:
+      'Tharindu Wijethilake, Sachintha Pitigala, Chinthanie Weerakoon, Chamath Keppitiyagama, Kasun De Zoysa',
+    venue: '6th International Conference on Advancements in Computing (ICAC), pp. 79–84, IEEE',
+    year: '2024',
+    summary:
+      'Predicts the latency class of an unseen Multipath TCP (MPTCP) subflow from an observed subflow by evaluating six data-flow encodings across five machine learning techniques.',
+    url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR-2rYcAAAAJ&citation_for_view=aR-2rYcAAAAJ:IjCSPb-OGe4C',
+  },
+]
+
 export const projects = [
   {
     title: 'Improving Low-Level Isolation of Containers: Leveraging Microkernel Design',
