@@ -28,6 +28,15 @@ export const socialLinks = [
 
 export const publications = [
   {
+    title: 'An Evaluation of Multipath Tcp with Highly Assymetric Subflows',
+    authors: 'Dinendra Bandara Karunarathne, Tharindu Wijethilake, Chamath Keppitiyagama',
+    venue: 'International Journal on Advances in ICT for Emerging Regions (ICTer), Vol. 17, Issue 1, pp. 56–65',
+    year: '2024',
+    summary:
+      'Analyzes Multipath TCP (MPTCP) behavior under highly asymmetric subflow bandwidth and latency using a Mininet testbed, and designs and evaluates Linux kernel scheduling algorithms to mitigate suboptimal performance.',
+    url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR-2rYcAAAAJ&citation_for_view=aR-2rYcAAAAJ:UeHWp8X0CEIC',
+  },
+  {
     title: 'Telltale Twin: Mutual Information in Multipath TCP Subflows',
     authors: 'Tharindu Wijethilake, Chamath Keppitiyagama, Sachintha Pitigala, Kasun De Zoysa',
     venue: 'International Journal on Advances in ICT for Emerging Regions (ICTer), Vol. 18, Issue 1, pp. 1–8',
@@ -107,6 +116,13 @@ export const projects = [
     summary:
       'Designs and implements a user-space command-line shell interface for interacting with an experimental microkernel-based operating system.',
     tags: ['Microkernels', 'Operating Systems', 'Shell'],
+  },
+  {
+    title: 'Performance on Virtualization Environments with Virtual TAP',
+    researcher: 'Supun Chandrajith Senanayake',
+    summary:
+      'Evaluates network and system performance across virtualization environments utilizing Virtual TAP interfaces.',
+    tags: ['Virtualization', 'Virtual TAP', 'Performance'],
   },
 ]
 
