@@ -34,7 +34,7 @@ export const publications = [
     year: '2024',
     summary:
       'Analyzes Multipath TCP (MPTCP) behavior under highly asymmetric subflow bandwidth and latency using a Mininet testbed, and designs and evaluates Linux kernel scheduling algorithms to mitigate suboptimal performance.',
-    url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR-2rYcAAAAJ&citation_for_view=aR-2rYcAAAAJ:UeHWp8X0CEIC',
+    url: 'https://journal.icter.org/index.php/ICTer/article/view/515',
   },
   {
     title: 'Telltale Twin: Mutual Information in Multipath TCP Subflows',
@@ -43,7 +43,7 @@ export const publications = [
     year: '2025',
     summary:
       'Investigates the correlation between data flow characteristics across Multipath TCP (MPTCP) subflows using Mininet experiments, demonstrating that network information of an unseen subflow can be inferred by observing another subflow.',
-    url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR-2rYcAAAAJ&citation_for_view=aR-2rYcAAAAJ:zYLM7Y9cAGgC',
+    url: 'https://reference-global.com/article/10.4038/icter.v18i1.7285',
   },
   {
     title:
@@ -54,7 +54,7 @@ export const publications = [
     year: '2024',
     summary:
       'Predicts the latency class of an unseen Multipath TCP (MPTCP) subflow from an observed subflow by evaluating six data-flow encodings across five machine learning techniques.',
-    url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aR-2rYcAAAAJ&citation_for_view=aR-2rYcAAAAJ:IjCSPb-OGe4C',
+    url: 'https://ieeexplore.ieee.org/abstract/document/10850971',
   },
 ]
 
