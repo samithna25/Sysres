@@ -1,3 +1,4 @@
+import { User } from 'lucide-react'
 import { team } from '../content'
 
 /** Full-width profile card shared by the principal investigator and team members. */
@@ -59,6 +60,32 @@ export default function Team() {
             ))}
           </div>
         </div>
+
+        {Array.isArray(team.researchers) && team.researchers.length > 0 && (
+          <div>
+            <h2 className="text-xl font-semibold text-navy">Researchers</h2>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {team.researchers.map((researcher) => (
+                <article
+                  key={researcher.name}
+                  className="flex items-center gap-4 rounded-2xl border border-line bg-white p-5 shadow-xs"
+                >
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sky text-accent">
+                    <User size={22} aria-hidden="true" />
+                  </div>
+                  <div className="min-w-0">
+                    <span className="inline-block rounded-full bg-sky px-2.5 py-0.5 text-xs font-semibold text-accent">
+                      {researcher.role}
+                    </span>
+                    <h3 className="mt-1.5 text-base font-bold leading-snug text-navy">
+                      {researcher.name}
+                    </h3>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   )
