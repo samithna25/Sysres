@@ -152,4 +152,13 @@ export const team = {
       image: '/tnb.jpg',
     },
   ],
+  researchers: [
+    { name: 'J.R.M. Dinendra Bandara Karunarathne', role: 'Researcher' },
+    { name: 'Sachintha Pitigala', role: 'Researcher' },
+    { name: 'Chinthanie Weerakoon', role: 'Researcher' },
+    { name: 'P. M. Y. Pushpakumara', role: 'Researcher' },
+    { name: 'K.A.A. Wanigarathne', role: 'Researcher' },
+    { name: 'M.A.N.T. Marasinghe', role: 'Researcher' },
+    { name: 'Supun Chandrajith Senanayake', role: 'Researcher' },
+  ],
 }
