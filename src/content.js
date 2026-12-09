@@ -169,7 +169,7 @@ export const team = {
 export const contact = {
   heading: 'Contact Us',
   subheading:
-    'Have a question about our systems research, publications, or collaboration opportunities? Send a message directly to our research group supervisor.',
+    'Have a question about our systems research, publications, or collaboration opportunities? Send a message directly to our research group.',
   officeHours: 'Monday – Friday, 8:30 AM – 4:30 PM',
   recipientEmail: 'aja@ucsc.cmb.ac.lk',
   emails: [
