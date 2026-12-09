@@ -152,10 +152,13 @@ export const team = {
       image: '/tnb.jpg',
     },
   ],
+  advisors: [
+    { name: 'Wathsala Vithanage', role: 'Advisor', image: '/wts.jpg' },
+    { name: 'Deependra Ariyadewa', role: 'Advisor', image: '/dep.jpg' },
+    { name: 'Udayanga Wickramasinghe', role: 'Advisor', image: '/udw.jpg' },
+  ],
   researchers: [
     { name: 'J.R.M. Dinendra Bandara Karunarathne', role: 'Researcher' },
-    { name: 'Sachintha Pitigala', role: 'Researcher' },
-    { name: 'Chinthanie Weerakoon', role: 'Researcher' },
     { name: 'P. M. Y. Pushpakumara', role: 'Researcher' },
     { name: 'K.A.A. Wanigarathne', role: 'Researcher' },
     { name: 'M.A.N.T. Marasinghe', role: 'Researcher' },

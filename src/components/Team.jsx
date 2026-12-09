@@ -41,6 +41,45 @@ function MemberCard({ member, Heading = 'h3' }) {
   )
 }
 
+/** Compact grid section for team groups without full profile photos or bios. */
+function CompactMemberSection({ title, people }) {
+  if (!Array.isArray(people) || people.length === 0) return null
+
+  return (
+    <div>
+      <h2 className="text-xl font-semibold text-navy">{title}</h2>
+      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {people.map((person) => (
+          <article
+            key={person.name}
+            className="flex items-center gap-4 rounded-2xl border border-line bg-white p-5 shadow-xs"
+          >
+            {person.image ? (
+              <img
+                src={person.image}
+                alt={person.name}
+                className="h-14 w-14 shrink-0 rounded-full border border-line object-cover object-top"
+              />
+            ) : (
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sky text-accent">
+                <User size={22} aria-hidden="true" />
+              </div>
+            )}
+            <div className="min-w-0">
+              <span className="inline-block rounded-full bg-sky px-2.5 py-0.5 text-xs font-semibold text-accent">
+                {person.role}
+              </span>
+              <h3 className="mt-1.5 text-base font-bold leading-snug text-navy">
+                {person.name}
+              </h3>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 export default function Team() {
   return (
     <section className="bg-white">
@@ -61,31 +100,8 @@ export default function Team() {
           </div>
         </div>
 
-        {Array.isArray(team.researchers) && team.researchers.length > 0 && (
-          <div>
-            <h2 className="text-xl font-semibold text-navy">Researchers</h2>
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {team.researchers.map((researcher) => (
-                <article
-                  key={researcher.name}
-                  className="flex items-center gap-4 rounded-2xl border border-line bg-white p-5 shadow-xs"
-                >
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sky text-accent">
-                    <User size={22} aria-hidden="true" />
-                  </div>
-                  <div className="min-w-0">
-                    <span className="inline-block rounded-full bg-sky px-2.5 py-0.5 text-xs font-semibold text-accent">
-                      {researcher.role}
-                    </span>
-                    <h3 className="mt-1.5 text-base font-bold leading-snug text-navy">
-                      {researcher.name}
-                    </h3>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        )}
+        <CompactMemberSection title="Advisors" people={team.advisors} />
+        <CompactMemberSection title="Researchers" people={team.researchers} />
       </div>
     </section>
   )
