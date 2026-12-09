@@ -4,6 +4,7 @@ import Hero from './components/Hero'
 import Publications from './components/Publications'
 import Projects from './components/Projects'
 import Team from './components/Team'
+import Contact from './components/Contact'
 import Footer from './components/Footer'
 import { navLinks, site } from './content'
 
@@ -65,6 +66,7 @@ export default function App() {
   else if (path === '/publications') page = <Publications />
   else if (path === '/projects') page = <Projects />
   else if (path === '/team') page = <Team />
+  else if (path === '/contact') page = <Contact />
 
   return (
     <div onClick={handleClick} className="flex min-h-screen flex-col">
